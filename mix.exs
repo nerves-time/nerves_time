@@ -12,7 +12,7 @@ defmodule NervesTime.MixProject do
     [
       app: :nerves_time,
       version: @version,
-      elixir: "~> 1.13",
+      elixir: "~> 1.17",
       description: @description,
       package: package(),
       source_url: @source_url,
